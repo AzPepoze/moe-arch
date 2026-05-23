@@ -1,0 +1,27 @@
+---
+componentName:  moe-arch
+
+strings:
+    productName:         Moe-Arch
+    shortProductName:    Moe-Arch
+    version:             Rolling
+    shortVersion:        Rolling
+    versionedName:       Moe-Arch Rolling
+    shortVersionedName:  Moe-Arch Rolling
+    bootloaderEntryName: Moe-Arch
+
+images:
+    productLogo:         "logo.png"
+    productIcon:         "logo.png"
+    productWelcome:      "welcome.png"
+
+slideshow:               "show.qml"
+
+style:
+    sidebarBackground:    "#09090b"
+    sidebarText:          "#ffffff"
+    sidebarTextSelect:    "#ffffff"
+    sidebarTextHighlight: "#a1a1aa"
+
+yaml:
+    stylesheet: "stylesheet.qss"
